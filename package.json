@@ -1,0 +1,72 @@
+{
+  "name": "dsh-claude-preset-memory",
+  "version": "0.4.0",
+  "description": "Claude Code preset + auto memory for DeepSeek Harness in one bundle: the Claude Code agent preset (behavioral prompt, 11 core tool descriptions, plan mode, 9-section compaction, vendored from dsh-claude-preset v1.0.3) plus a MEMORY.md index auto-injected at session start, topic files read on demand, and a review pass — with write-time duplicate, credential, and injection checks.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "claude-code",
+    "preset",
+    "memory",
+    "auto-memory"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tachi-sheri/dsh-claude-preset-memory.git"
+  },
+  "homepage": "https://github.com/tachi-sheri/dsh-claude-preset-memory#readme",
+  "bugs": {
+    "url": "https://github.com/tachi-sheri/dsh-claude-preset-memory/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./preset": "./claude/index.js",
+    "./compaction": "./claude/compaction.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib/store.js",
+    "lib/tools.js",
+    "lib/prompt.js",
+    "lib/review.js",
+    "lib/security.js",
+    "claude/index.js",
+    "claude/prompt-text.js",
+    "claude/tool-descriptions.js",
+    "claude/compaction.js",
+    "claude/LICENSE",
+    "claude/README.md",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "docs/DETAIL.md",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-agent-preset": ">=0.2.0",
+    "@deepseek-ai/dsh-compaction-basic": ">=0.2.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-agent-preset": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-compaction-basic": {
+      "optional": true
+    }
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Claude Code 预设 + 自动记忆",
+    "description": "一个 bundle 提供两层能力：① Claude Code 智能体预设（行为系统提示词、11 项核心工具描述、Plan Mode 规划结构、9 段式上下文压缩，源自 dsh-claude-preset v1.0.3，MIT）：新建会话时在预设列表里选择 \"Claude Code\"。② 自动记忆：MEMORY.md 索引在每个会话自动注入，主题文件按需读取；memory 工具提供检索、读取、写入与维护（review）动作，把验证过的规则、修正与陷阱跨会话沉淀下来；写入时做重复、凭据与注入句式检查。",
+    "detail": "docs/DETAIL.md"
+  }
+}
